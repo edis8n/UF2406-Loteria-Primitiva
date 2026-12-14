@@ -1,0 +1,71 @@
+/* Cuerpo (Body) */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightgrey;
+}
+
+/* Título (h1) */
+h1{
+    margin-bottom: 35px;
+}
+
+/* Párrafo (p) */
+p{
+    margin-bottom: 45px;
+}
+
+/* CLASE: Contenedor principal (div) */
+.contenedor{
+    width: 800px;
+    margin: 50px auto;
+    text-align: center;
+    background-color: white;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px black;
+}
+
+/* CLASE: Zona de resultados (section) */
+.resultado{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+/* CLASE: Casillas de números (div) */
+.numero{
+    width: 60px;
+    height: 60px;
+
+    border: 2px solid black;
+    border-radius: 50%; /* Forma de círculo */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    background-color: white;
+}
+
+/* ID: Botón (generar combinación) */
+#btnGenerar{
+
+    background-color: #0d6efd;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* ID: Botón (generar combinación) --> Efecto al pasar el ratón */
+#btnGenerar:hover{
+    background-color: #2063c9;
+}
