@@ -2,6 +2,29 @@
 
 Aplicación web desarrollada con HTML, CSS y JavaScript que genera 6 números aleatorios comprendidos entre 1 y 49 sin repetir.
 
+## Estructura del proyecto
+
+```text
+UF2406-Loteria-Primitiva
+│
+├── 00-Algoritmo
+│   ├── algoritmoLoteria.rap
+│   ├── algoritmoLoteria_UsoArray.rap
+│   └── algoritmoLoteria_UsoArray.pdf
+│
+├── 01-Prototipo
+│   └── Archivos del diseño realizado en Balsamiq
+│
+├── 02-Web
+│   ├── index.html
+│   ├── css
+│   │   └── styles.css
+│   └── js
+│       └── scripts.js
+│
+└── README.md
+```
+
 ## Funcionalidades
 
 - Generación de 6 números aleatorios.
