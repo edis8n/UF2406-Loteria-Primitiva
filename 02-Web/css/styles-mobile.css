@@ -1,0 +1,39 @@
+/* Estilos para dispositivos móviles */
+
+/* Contenedor principal */
+.contenedor {
+    width: 95%;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Título */
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Párrafo */
+p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Zona de resultados */
+.resultado {
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Casillas de números */
+.numero {
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+}
+
+/* Botón generar combinación */
+#btnGenerar {
+    padding: 10px 20px;
+    font-size: 14px;
+}
