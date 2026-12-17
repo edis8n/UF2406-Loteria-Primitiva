@@ -5,22 +5,30 @@ Aplicación web desarrollada con HTML, CSS y JavaScript que genera 6 números al
 ## Estructura del proyecto
 
 ```text
-UF2406-Loteria-Primitiva
+UF2406-Loteria-Primitiva/
 │
-├── 00-Algoritmo
+├── 00-Algoritmo/
+│   ├── algoritmoLoteria.png
 │   ├── algoritmoLoteria.rap
-│   ├── algoritmoLoteria_UsoArray.rap
-│   └── algoritmoLoteria_UsoArray.pdf
+│   ├── algoritmoLoteria_UsoArray.png
+│   └── algoritmoLoteria_UsoArray.rap
 │
-├── 01-Prototipo
-│   └── Archivos del diseño realizado en Balsamiq
+├── 01-Prototipo/
+│   ├── SorteoLoteria.bmpr
+│   └── SorteoLoteria.pdf
 │
-├── 02-Web
-│   ├── index.html
-│   ├── css
-│   │   └── styles.css
-│   └── js
-│       └── scripts.js
+├── 02-Web/
+│   ├── css/
+│   │   ├── styles-desktop.css
+│   │   └── styles-mobile.css
+│   │
+│   ├── img/
+│   │   └── favicon.png
+│   │
+│   ├── js/
+│   │   └── scripts.js
+│   │
+│   └── index.html
 │
 └── README.md
 ```
@@ -31,6 +39,8 @@ UF2406-Loteria-Primitiva
 - Números comprendidos entre 1 y 49.
 - Control de números repetidos.
 - Interfaz sencilla e intuitiva.
+- Diseño responsive adaptado a dispositivos móviles y ordenadores.
+- Icono personalizado (favicon).
 - Publicación en hosting AwardSpace.
 
 ## Tecnologías utilizadas
@@ -38,10 +48,13 @@ UF2406-Loteria-Primitiva
 - HTML5
 - CSS3
 - JavaScript
-- RAPTOR
-- Balsamiq
-- FileZilla
-- AwardSpace
+
+## Herramientas utilizadas
+
+- RAPTOR: desarrollo del algoritmo.
+- Balsamiq: diseño del prototipo.
+- FileZilla: transferencia de archivos mediante FTP.
+- AwardSpace: alojamiento de la aplicación web.
 
 ## Autor
 
@@ -49,4 +62,4 @@ Edison Brayan Vivas Alvites
 
 ## URL de la aplicación
 
-http://loteria-primitiva-ebva.atwebpages.com
+[🌐 Acceder a Lotería Primitiva](http://loteria-primitiva-ebva.atwebpages.com)
